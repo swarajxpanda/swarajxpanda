@@ -15,17 +15,13 @@ leakage and overfitting on Nifty 50. shuffled cross-validation inflated Sharpe f
 analytics for Zerodha Kite Connect holdings: Ledoit-Wolf covariance, PCA effective number of bets, exit signals and an NSE500 screener.<br>
 <sub>FastAPI · React · CI</sub>
 
+**[multiply](https://github.com/swarajxpanda/multiply)**<br>
+swing and positional trading on Zerodha Kite Connect: point-in-time Nifty 500 backtests, a swing pullback strategy that beat the index on a locked 2023–26 holdout, paper trading, walk-forward LightGBM and portfolio health (PCA effective number of bets).<br>
+<sub>FastAPI · Svelte · SQLite · LightGBM</sub>
+
 **[plan your shot](https://github.com/swarajxpanda/planyourshot)**<br>
 turns a screenplay into a production-ready shot list, with an AI assistant that has read the whole script.<br>
-<sub>FastAPI · PostgreSQL · TypeScript · Ollama / Gemini</sub>
-
-**[nuScenes bird's-eye view](https://github.com/swarajxpanda/nuscenes-bev)**<br>
-stitches six surround cameras into one top-down view, with a ground mask that removes IPM's starburst distortion.<br>
-<sub>Python · OpenCV</sub>
-
-**[civitas](https://github.com/swarajxpanda/civitas)**<br>
-agent-based simulation of civilisations that trade, fight and collapse under scarcity. rl agents in progress.<br>
-<sub>Python</sub>
+<sub>FastAPI · PostgreSQL · TypeScript · Ollama / Gemini · ComfyUI</sub>
 
 ## Skills
 ### Primary
